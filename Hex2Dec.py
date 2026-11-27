@@ -6,4 +6,4 @@ def Hex2Dec(hex:String)->String:
         d=d*16+charsDecDict[h]
     return str(d)
 
-print(Hex2Dec("12A"))
+print(Hex2Dec("12C"))
